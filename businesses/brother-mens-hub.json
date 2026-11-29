@@ -1,0 +1,169 @@
+{
+  "slug": "brother-mens-hub",
+  "name": "Brother Men's Hub",
+  "tagline": "Style for every brother",
+  "logo": "logos/brother-mens-hub.svg",
+  "showName": true,
+  "theme": "noir",
+  "colors": {
+    "accent": "#ffc06a",
+    "accent2": "#ec7a2c"
+  },
+  "reviewUrl": "",
+  "googlePlaceId": "ChIJTeOFKfGj2zsR4EVLUn2SoXU",
+  "_reviewLinkNote": "From the Maps share link https://maps.app.goo.gl/Nx4x3YqpUT4PLv8BA (listing 0x3bdba3f12985e34d:0x75a1927d524b45e0). Google name changed to 'Brother Men's Hub' on 29 Nov 2026 (managed by the agency). Tagline, products and numbers from the shop's signboard.",
+  "contact": {
+    "phone": "+919146461333",
+    "phone2": "+918010398886",
+    "whatsapp": "919146461333",
+    "email": "",
+    "website": "",
+    "instagram": "https://www.instagram.com/brother_mens_hub_02/",
+    "facebook": "",
+    "mapsUrl": "https://maps.google.com/?cid=8476217040637216224",
+    "address": "Galli No. 11, Pundalika Nagar, Hanuman Nagar, Pundlik Nagar, Cidco, Chhatrapati Sambhajinagar, Maharashtra 431001"
+  },
+  "map": {
+    "query": "Brother Men's Hub, Pundlik Nagar, Cidco, Chhatrapati Sambhajinagar",
+    "zoom": 16
+  },
+  "sections": [
+    {
+      "eyebrow": "Visit us",
+      "title": "Style for every brother",
+      "paragraphs": [
+        "Jeans, T-shirts, shirts and jackets, plus ethnic and wedding wear, suits and blazers for men.",
+        "Galli No. 11, Pundlik Nagar, Cidco, Chhatrapati Sambhajinagar. Call 91464 61333 or 80103 98886."
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "jeans",
+      "label": "Jeans & trousers",
+      "good": [
+        "Perfect fit",
+        "Good denim quality",
+        "Lots of styles and colours",
+        "Comfortable to wear"
+      ],
+      "bad": [
+        "My size wasn't available",
+        "Fit wasn't right for me"
+      ]
+    },
+    {
+      "id": "tshirts",
+      "label": "T-shirts",
+      "good": [
+        "Trendy designs",
+        "Soft cotton",
+        "Great value for money",
+        "Good range of sizes"
+      ],
+      "bad": [
+        "Few designs to choose from",
+        "Fabric felt thin"
+      ]
+    },
+    {
+      "id": "shirts",
+      "label": "Shirts",
+      "good": [
+        "Nice formal shirts",
+        "Stylish casual shirts",
+        "Good stitching",
+        "Latest patterns"
+      ],
+      "bad": [
+        "Colour I wanted wasn't there",
+        "Felt a bit pricey"
+      ]
+    },
+    {
+      "id": "jackets",
+      "label": "Jackets",
+      "good": [
+        "Stylish jackets",
+        "Warm and good quality",
+        "Good variety"
+      ],
+      "bad": [
+        "Limited jacket range"
+      ]
+    },
+    {
+      "id": "ethnic",
+      "label": "Ethnic & wedding wear",
+      "good": [
+        "Lovely kurtas",
+        "Great wedding collection",
+        "Perfect for festivals"
+      ],
+      "bad": [
+        "Not many ethnic options"
+      ]
+    },
+    {
+      "id": "suits",
+      "label": "Suits & blazers",
+      "good": [
+        "Sharp suits",
+        "Blazer fit was great",
+        "Good for parties and functions"
+      ],
+      "bad": [
+        "Suit needed alterations"
+      ]
+    }
+  ],
+  "general": {
+    "good": [
+      "Friendly staff",
+      "Helped me choose",
+      "Fair prices",
+      "Latest fashion",
+      "Clean and neat shop",
+      "Good trial experience"
+    ],
+    "bad": [
+      "Had to wait for help",
+      "Prices weren't clear",
+      "Shop was crowded"
+    ]
+  },
+  "closers": {
+    "en": {
+      "high": [
+        "Would recommend to every brother.",
+        "Will shop here again."
+      ],
+      "mid": [
+        "Overall it was okay."
+      ],
+      "low": [
+        "Hope they improve this."
+      ]
+    },
+    "hinglish": {
+      "high": [
+        "Sabko recommend karenge.",
+        "Phir se yahin shopping karenge."
+      ],
+      "mid": [
+        "Overall theek tha."
+      ],
+      "low": [
+        "Umeed hai isme sudhaar hoga."
+      ]
+    }
+  },
+  "notePlaceholder": {
+    "en": "What did you buy? Anything else to mention?",
+    "hinglish": "Kya kharida? Aur kuch batana chahenge?"
+  },
+  "languages": [
+    "en",
+    "hinglish"
+  ]
+}
